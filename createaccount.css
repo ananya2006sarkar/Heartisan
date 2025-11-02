@@ -1,0 +1,96 @@
+:root{
+    --bg:#eae7e2;
+    --card:#fff;
+    --accent:#ff914d;
+    --muted:#6b6b6b;
+    --seller-bg:#fff7ec;
+    --radius:12px;
+    --maxw:560px;
+  }
+  
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    background: rgb(235, 228, 241);
+    color:#1f1f1f;
+    padding:36px 16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  
+  .wrap{display:flex; justify-content:center; align-items:flex-start; padding-bottom:40px}
+  
+  .card{
+    width:100%;
+    max-width:var(--maxw);
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:2vw;
+    box-shadow:0 1vw 2vw rgba(16,24,40,0.06);
+    border:1vw solid rgba(0,0,0,0.04);
+  }
+  
+  h1{margin:0 0 6px 0; font-size:1.3rem}
+  .muted{color:var(--muted); font-size:0.95rem; margin:0 0 12px 0}
+  
+  label{display:block; margin-top:12px; font-weight:600; font-size:1.4vw}
+  input[type="text"],
+  input[type="email"],
+  input[type="username"],
+  input[type="password"],
+  select,
+  textarea,
+  input[type="file"]{
+    width:100%;
+    padding:10px 12px;
+    margin-top:8px;
+    border-radius:8px;
+    border:1px solid #d8dbe0;
+    background:#fff;
+    font-size:0.95rem;
+  }
+  
+  input:focus, select:focus, textarea:focus{
+    outline:none;
+    border-color:var(--accent);
+    box-shadow:0 0 0 4px rgba(255,145,77,0.06);
+  }
+  
+  .row{display:flex; align-items:center; gap:10px; margin-top:14px}
+  .checkbox-label{font-weight:600; cursor:pointer}
+  
+  .seller-block{
+    margin-top:14px;
+    border-radius:10px;
+    background:var(--seller-bg);
+    border:1px solid #f0b76d;
+    padding:12px;
+    overflow:hidden;
+  
+    max-height:0;
+    transition:max-height 360ms ease, padding 220ms ease;
+    padding-top:0;
+    padding-bottom:0;
+  }
+  
+  .seller-block.open{
+    max-height:900px;
+    padding-top:12px;
+    padding-bottom:12px;
+  }
+  
+  .explain{margin-top:8px; font-size:0.95rem; color:#4b2f13}
+  
+  .primary{
+    margin-top:18px;
+    width:100%;
+    background:var(--accent);
+    color:#fff;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:1rem;
+  }
+  .primary:active{transform:translateY(1px)}
+  

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Account</title>
+  <link rel="stylesheet" href="css/createaccount.css">
+</head>
+<body>
+  <main class="wrap">
+    <form id="accountForm" class="card" novalidate>
+      <h1>Create your Heartisan account</h1>
+
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" placeholder="e.g. Priya Rao" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@domain.com" required>
+
+      <label for="username">Choose your username</label>
+      <input id="username" name="username" type="username" placeholder="priya_123" required>
+      
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" minlength="6" placeholder="6+ characters" required>
+
+      <div class="row">
+        <input id="sellCheck" name="sellCheck" type="checkbox" aria-controls="sellerBlock" aria-expanded="false">
+        <label for="sellCheck" class="checkbox-label">I want to sell handmade products (even if it's not my main business)</label>
+      </div>
+
+
+      <section id="sellerBlock" class="seller-block" aria-hidden="true">
+        <label for="sellerType">Seller type</label>
+        <select id="sellerType" name="sellerType" aria-describedby="sellerTypeHelp">
+          <option value="">Select a seller type (optional)</option>
+          <option value="fulltime">Full-time Artisan</option>
+          <option value="hobby">Hobby Seller (Sell occasionally)</option>
+          <option value="parttime">Part-time Seller</option>
+          <option value="independent">Independent Creator</option>
+        </select>
+        <p id="sellerTypeHelp" class="help muted">Choose how you identify as a seller. This helps us tailor onboarding and tips for you.</p>
+
+        <div id="sellerTypeExplanation" class="explain" aria-live="polite"></div>
+
+        <label for="shopName">Shop name</label>
+        <input id="shopName" name="shopName" type="text" placeholder="Your shop name (optional)">
+
+        <label for="productCategory">Primary product category</label>
+        <input id="productCategory" name="productCategory" type="text" placeholder="e.g. Handwoven textiles, pottery">
+
+        <label for="bio">Short bio / story</label>
+        <textarea id="bio" name="bio" rows="3" placeholder="Tell buyers about your craft"></textarea>
+      </section>
+
+      <button type="submit" class="primary">Create account</button>
+    </form>
+  </main>
+
+  <script src="js/createaccount.js"></script>
+</body>
+</html>

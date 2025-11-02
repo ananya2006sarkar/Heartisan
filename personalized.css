@@ -1,0 +1,170 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+  body{
+    background-color: #fdfffe;
+}
+.nav{
+  font-size: 1.7vw;
+  background-color: #ebdede;
+  justify-content: center;
+  align-items: center;
+}
+.homepage{
+  margin-left: 80vw;
+  padding: 2vw;
+}
+.accountpage{
+  padding:2vw;
+}
+.brand{
+    font-size: 2vw;
+    margin-left: 2vw;
+}
+
+.section h2 {
+    font-size: 1.6vw;
+    margin-bottom: 8px;
+
+  }
+  
+  .section p {
+    font-size: 1.4vw;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+  
+
+  .personalized-form,
+  .form-box.card {
+    margin-left: 9vw;
+    padding: 24px;
+    margin-top: 18px;
+    border: #9184cc;
+
+    box-shadow: 0 1vw 1vw rgba(0,0,0,0.15);
+  }
+  
+
+  .form-box label {
+    margin-left: 1vw;
+    margin-top: 12px;
+    font-weight: 600;
+    display: block;
+    font-size: 1.3vw;
+    color: #333;
+  }
+  
+
+  .form-box input[type="text"],
+  .form-box input[type="file"],
+  .form-box textarea {
+    margin-top: 1vw;
+    width: 30vw;
+    padding: 1vw;
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid #e6e6e6;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.2s ease-in-out;
+  }
+  
+
+  .form-box input:focus,
+  .form-box textarea:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(255,145,77,0.25);
+  }
+  
+
+  #sendRequestBtn { 
+    margin-top: 20px;
+    width: 100%;
+    background: var(--accent);
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 10px;
+    border: 1vw black;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  #sendRequestBtn:hover {
+    transform: scale(1.02);
+    opacity: 0.95;
+  }
+  
+
+  #reqStatus {
+    margin-top: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #0a9d42;
+  }
+  
+
+  #inspirationPreview {
+    display: none;
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    margin-top: 12px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+
+  .custom-request-card {
+    background: var(--card);
+    padding: 16px;
+    border-radius: var(--radius);
+    width: 260px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .custom-request-card h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #333;
+  }
+  
+  .custom-request-card p {
+    margin-top: 6px;
+    color: #555;
+    line-height: 1.4;
+  }
+  
+  .custom-request-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 12px;
+  }
+  
+  .custom-request-card small {
+    margin-top: 8px;
+    color: var(--muted);
+  }
+  
+
+  @media (max-width: 600px) {
+    .form-box {
+      padding: 18px;
+    }
+  
+    #sendRequestBtn {
+      padding: 14px;
+    }
+  
+    #inspirationPreview {
+      max-height: 200px;
+    }
+  }
+  
